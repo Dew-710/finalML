@@ -1,0 +1,29 @@
+{
+  "dataset_rows": 30000,
+  "default_rate": 0.2212,
+  "split": {
+    "train": 19200,
+    "validation": 4800,
+    "test": 6000
+  },
+  "selected_alpha": 10.0,
+  "threshold": 0.5,
+  "test_metrics": {
+    "n": 6000,
+    "defaults": 1327,
+    "default_rate": 0.22116666666666668,
+    "roc_auc": 0.7267071284944164,
+    "average_precision": 0.5045092386870541,
+    "brier_score": 0.1435647280468367,
+    "log_loss": 0.4565945168084761,
+    "threshold": 0.5,
+    "precision": 0.6498257839721254,
+    "recall": 0.28108515448379806,
+    "specificity": 0.9569869462871817,
+    "f1": 0.3924250394529195,
+    "true_negative": 4472,
+    "false_positive": 201,
+    "false_negative": 954,
+    "true_positive": 373
+  }
+}

@@ -1,0 +1,13 @@
+feature,feature_label,coefficient,odds_ratio,direction
+education_4,Trình độ học vấn = 4,-0.7074762355860793,0.4928865586448771,Giảm rủi ro
+months_delayed_6m,Số tháng có trễ hạn,0.5224261947844357,1.6861135309775186,Tăng rủi ro
+pay_status_1,Trạng thái thanh toán tháng 1,0.3201351729426903,1.3773139273301394,Tăng rủi ro
+average_payment_6m,Khoản thanh toán trung bình 6 tháng,-0.20749189386715614,0.8126198289506844,Giảm rủi ro
+limit_balance,Hạn mức tín dụng,-0.15716601974542604,0.8545621728456879,Giảm rủi ro
+maximum_delay_6m,Mức trễ hạn lớn nhất 6 tháng,0.10873353800338248,1.1148652415408833,Tăng rủi ro
+payment_to_bill_ratio_6m,Tỷ lệ thanh toán trên dư nợ 6 tháng,0.05243640331051671,1.053835539495781,Tăng rủi ro
+latest_utilization,Tỷ lệ sử dụng hạn mức gần nhất,-0.03989684987209378,0.9608885498174138,Giảm rủi ro
+bill_trend_6m,Biến động dư nợ 6 tháng,0.036962091788893175,1.037653684497649,Tăng rủi ro
+education_3,Trình độ học vấn = 3,-0.017825343260403238,0.9823325883832433,Giảm rủi ro
+average_bill_6m,Dư nợ hóa đơn trung bình 6 tháng,0.010181347118025721,1.0102333533806815,Tăng rủi ro
+education_2,Trình độ học vấn = 2,-0.0015892191825931231,0.9984120429575177,Giảm rủi ro

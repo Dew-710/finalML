@@ -1,0 +1,2 @@
+customer_id,probability_default,threshold,result,top_reasons
+KH001,0.1613326058213766,0.5,Không cảnh báo,Số tháng có trễ hạn (-0.282); Khoản thanh toán trung bình 6 tháng (+0.060); Hạn mức tín dụng (+0.057); Mức trễ hạn lớn nhất 6 tháng (-0.036); Tỷ lệ thanh toán trên dư nợ 6 tháng (-0.019)
